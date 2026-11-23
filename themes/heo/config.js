@@ -27,6 +27,7 @@ const CONFIG = {
     { title: '欢迎来到我的博客', url: 'https://wow17.com' }, // 17改动，复制粘贴。
     { title: '重建并迁移中，敬请期待', url: 'https://wow17.com' } // 17改动，复制粘贴。
   ],
+  HEO_NOTICE_BAR_INTERVAL: 3000, // 多条通知的切换间隔，单位毫秒；非正数或无效值回退为 3000
 
   // 英雄区左右侧组件颠倒位置
   HEO_HERO_REVERSE: false,
